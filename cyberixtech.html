@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<!-- ================= SEO ================= -->
+<title>CyberixTech Solutions | Intelligent IT Services</title>
+<meta name="description" content="CyberixTech provides AI-driven IT solutions, cybersecurity, cloud services, software development, and digital transformation.">
+<meta name="keywords" content="IT Services, Cyber Security, AI Solutions, Cloud, Software Development">
+<meta name="author" content="CyberixTech Solutions">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- ================= FONTS ================= -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Orbitron:wght@500&display=swap" rel="stylesheet">
+
+<style>
+/* ================= RESET ================= */
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+
+/* ================= BODY ================= */
+body{
+    font-family:'Inter',sans-serif;
+    background:radial-gradient(circle at top,#0b1f2a,#020617);
+    color:#e6f6ff;
+}
+
+/* ================= AI CANVAS ================= */
+canvas{
+    position:fixed;
+    inset:0;
+    z-index:-1;
+}
+
+/* ================= GLOBAL ================= */
+section{padding:100px 80px}
+h2{
+    font-family:'Orbitron',sans-serif;
+    text-align:center;
+    margin-bottom:60px;
+    color:#9ae6ff;
+}
+.glass{
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(16px);
+    border:1px solid rgba(0,212,255,.25);
+    border-radius:22px;
+}
+
+/* ================= HEADER ================= */
+header{
+    padding:20px 80px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    border-bottom:1px solid rgba(0,212,255,.25);
+}
+.logo img{height:40px}
+nav a{
+    color:#cceeff;
+    text-decoration:none;
+    margin-left:40px;
+    opacity:.85;
+}
+nav a:hover{opacity:1}
+
+/* ================= HERO ================= */
+.hero{
+    min-height:90vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+.hero-box{
+    padding:70px;
+    max-width:900px;
+}
+.hero h1{
+    font-family:'Orbitron',sans-serif;
+    font-size:52px;
+    background:linear-gradient(90deg,#00d4ff,#9ae6ff,#00d4ff);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+.hero p{margin-top:20px;color:#b6e9ff}
+.hero button{
+    margin-top:40px;
+    padding:15px 45px;
+    border:none;
+    border-radius:30px;
+    background:#00d4ff;
+    color:#000;
+    cursor:pointer;
+}
+
+/* ================= SERVICES ================= */
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:30px;
+}
+.card{
+    padding:40px;
+    transition:.3s;
+}
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 30px rgba(0,212,255,.3);
+}
+.card h3{color:#7de3ff;margin-bottom:12px}
+
+/* ================= PRICING ================= */
+.pricing{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+.price{
+    padding:50px;
+    text-align:center;
+}
+.price h3{color:#7de3ff}
+.price span{
+    display:block;
+    font-size:36px;
+    margin:20px 0;
+}
+
+/* ================= CASE STUDIES ================= */
+.cases{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:30px;
+}
+.case{padding:40px}
+
+/* ================= CONTACT ================= */
+form{
+    max-width:700px;
+    margin:auto;
+    display:grid;
+    gap:20px;
+}
+input,textarea{
+    padding:14px;
+    border-radius:10px;
+    border:none;
+    background:rgba(255,255,255,.1);
+    color:#fff;
+}
+button.submit{
+    background:#00d4ff;
+    color:#000;
+    padding:14px;
+    border:none;
+    border-radius:25px;
+    cursor:pointer;
+}
+
+/* ================= FOOTER ================= */
+footer{
+    padding:40px;
+    text-align:center;
+    border-top:1px solid rgba(0,212,255,.25);
+    color:#9ccfe6;
+}
+
+/* ================= RESPONSIVE ================= */
+@media(max-width:768px){
+    header{padding:20px}
+    section{padding:60px 20px}
+    .hero h1{font-size:34px}
+}
+</style>
+</head>
+
+<body>
+
+<canvas id="ai"></canvas>
+
+<!-- ================= HEADER ================= -->
+<header>
+    <div class="logo">
+        <img src="logo.png" alt="CyberixTech Logo">
+    </div>
+    <nav>
+        <a href="#services">Services</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#cases">Case Studies</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+    <div class="glass hero-box">
+        <h1>Intelligent IT Solutions</h1>
+        <p>Secure, scalable, and AI-driven technology services helping businesses grow and innovate.</p>
+        <button>Get Started</button>
+    </div>
+</section>
+
+<!-- ================= SERVICES ================= -->
+<section id="services">
+<h2>Our Services</h2>
+<div class="cards">
+    <div class="glass card"><h3>Cyber Security</h3><p>Advanced threat protection, audits, and compliance.</p></div>
+    <div class="glass card"><h3>Software Development</h3><p>Custom web & enterprise applications.</p></div>
+    <div class="glass card"><h3>Cloud & DevOps</h3><p>Cloud migration, CI/CD, and optimization.</p></div>
+    <div class="glass card"><h3>AI & Automation</h3><p>Machine learning, analytics, and smart systems.</p></div>
+</div>
+</section>
+
+<!-- ================= PRICING ================= -->
+<section id="pricing">
+<h2>Pricing Plans</h2>
+<div class="pricing">
+    <div class="glass price"><h3>Starter</h3><span>$499</span><p>Basic IT support & consulting</p></div>
+    <div class="glass price"><h3>Professional</h3><span>$1,499</span><p>Security, cloud & development</p></div>
+    <div class="glass price"><h3>Enterprise</h3><span>Custom</span><p>Full-scale IT & AI solutions</p></div>
+</div>
+</section>
+
+<!-- ================= CASE STUDIES ================= -->
+<section id="cases">
+<h2>Case Studies</h2>
+<div class="cases">
+    <div class="glass case"><h3>FinTech Security</h3><p>Reduced breaches by 90% using AI threat detection.</p></div>
+    <div class="glass case"><h3>E-Commerce Platform</h3><p>Scaled to 1M+ users with cloud optimization.</p></div>
+    <div class="glass case"><h3>Healthcare Automation</h3><p>Improved data processing speed by 3x.</p></div>
+</div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact">
+<h2>Contact Us</h2>
+<form class="glass">
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Email Address" required>
+    <textarea rows="5" placeholder="How can we help?" required></textarea>
+    <button class="submit">Send Message</button>
+</form>
+</section>
+
+<footer>
+    © 2026 CyberixTech Solutions. All rights reserved.
+</footer>
+
+<script>
+/* ================= AI NETWORK ================= */
+const canvas=document.getElementById("ai");
+const ctx=canvas.getContext("2d");
+canvas.width=innerWidth;
+canvas.height=innerHeight;
+
+const nodes=[];
+for(let i=0;i<70;i++){
+    nodes.push({
+        x:Math.random()*canvas.width,
+        y:Math.random()*canvas.height,
+        vx:(Math.random()-.5)*0.4,
+        vy:(Math.random()-.5)*0.4
+    });
+}
+
+function animate(){
+    ctx.clearRect(0,0,canvas.width,canvas.height);
+    nodes.forEach(n=>{
+        n.x+=n.vx;n.y+=n.vy;
+        if(n.x<0||n.x>canvas.width)n.vx*=-1;
+        if(n.y<0||n.y>canvas.height)n.vy*=-1;
+        ctx.beginPath();
+        ctx.arc(n.x,n.y,2,0,Math.PI*2);
+        ctx.fillStyle="#00d4ff";
+        ctx.fill();
+    });
+    for(let i=0;i<nodes.length;i++){
+        for(let j=i+1;j<nodes.length;j++){
+            const dx=nodes[i].x-nodes[j].x;
+            const dy=nodes[i].y-nodes[j].y;
+            const d=Math.sqrt(dx*dx+dy*dy);
+            if(d<120){
+                ctx.strokeStyle=`rgba(0,212,255,${1-d/120})`;
+                ctx.beginPath();
+                ctx.moveTo(nodes[i].x,nodes[i].y);
+                ctx.lineTo(nodes[j].x,nodes[j].y);
+                ctx.stroke();
+            }
+        }
+    }
+    requestAnimationFrame(animate);
+}
+animate();
+</script>
+
+</body>
+</html>
